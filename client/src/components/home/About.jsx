@@ -99,7 +99,7 @@ const About = () => {
           <div className="mission-box">
             <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" />
             <h4>Secure Platform</h4>
-            <p>Your data is always protected.</p>
+            <p>Your data is always protected..</p>
           </div>
 
           <div className="mission-box">
@@ -114,6 +114,7 @@ const About = () => {
       {/* CTA */}
       <section className="about-cta">
         <h2>Start Your Journey Today</h2>
+        <h2>Click below</h2>
         <button onClick={() => navigate("/login")}>Get Started</button>
       </section>
     </div>
